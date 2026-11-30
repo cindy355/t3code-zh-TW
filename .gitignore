@@ -1,0 +1,6 @@
+*.asar
+*.tmp
+*.log
+install-status.txt
+__pycache__/
+.venv/
